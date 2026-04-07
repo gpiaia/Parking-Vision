@@ -1,0 +1,30 @@
+# Modelos de Machine Learning
+*.pt
+*.onnx
+
+# Vídeos e Mídias
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais (caso venha a usar)
+venv/
+env/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
